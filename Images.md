@@ -1,6 +1,3 @@
-
-## Images
-
 Houses and issues can have images associated with them.
 
 To add an image, click the add (+) button next to the Images title. This displays an image uploader which facilitates linking images by either uploading a local image or pointing to an image somewhere on the net using a url.
